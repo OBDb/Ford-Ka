@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.220338
+test_cases:
+- expected_values:
+    KA_ETC_TRIM_LRN: 2.58984
+  response: 7E805620338052E

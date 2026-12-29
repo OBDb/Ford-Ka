@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.220318
+test_cases:
+- expected_values:
+    KA_VCT_INT_ACT: 0
+  response: '7E8056203180000'
+- expected_values:
+    KA_VCT_INT_ACT: 0.0625
+  response: '7E8056203180001'
+- expected_values:
+    KA_VCT_INT_ACT: -49.5625
+  response: 7E805620318FCE7
+- expected_values:
+    KA_VCT_INT_ACT: -34.625
+  response: 7E805620318FDD6
+- expected_values:
+    KA_VCT_INT_ACT: -30.625
+  response: 7E805620318FE16
+- expected_values:
+    KA_VCT_INT_ACT: -12.875
+  response: 7E805620318FF32
+- expected_values:
+    KA_VCT_INT_ACT: -0.125
+  response: 7E805620318FFFE
+- expected_values:
+    KA_VCT_INT_ACT: -0.0625
+  response: 7E805620318FFFF

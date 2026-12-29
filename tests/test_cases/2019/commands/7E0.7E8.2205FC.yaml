@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.2205FC
+test_cases:
+- expected_values:
+    KA_PCM_CYL_HEAD_T_SENS_2_RAW: 91.6875
+  response: 7E8056205FC16EC
+- expected_values:
+    KA_PCM_CYL_HEAD_T_SENS_2_RAW: 94.75
+  response: 7E8056205FC17B0
+- expected_values:
+    KA_PCM_CYL_HEAD_T_SENS_2_RAW: 95.8125
+  response: 7E8056205FC17F4
+- expected_values:
+    KA_PCM_CYL_HEAD_T_SENS_2_RAW: 95.95312
+  response: 7E8056205FC17FD
+- expected_values:
+    KA_PCM_CYL_HEAD_T_SENS_2_RAW: 96.70312
+  response: 7E8056205FC182D
+- expected_values:
+    KA_PCM_CYL_HEAD_T_SENS_2_RAW: 97.45312
+  response: 7E8056205FC185D
+- expected_values:
+    KA_PCM_CYL_HEAD_T_SENS_2_RAW: 98.20312
+  response: 7E8056205FC188D

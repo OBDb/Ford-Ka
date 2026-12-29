@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.2203BA
+test_cases:
+- expected_values:
+    KA_AAT_V: 1.81818
+  response: 7E8056203BA0174
+- expected_values:
+    KA_AAT_V: 1.90127
+  response: 7E8056203BA0185
+- expected_values:
+    KA_AAT_V: 1.9697
+  response: 7E8056203BA0193
+- expected_values:
+    KA_AAT_V: 1.99902
+  response: 7E8056203BA0199
+- expected_values:
+    KA_AAT_V: 2.08211
+  response: 7E8056203BA01AA
+- expected_values:
+    KA_AAT_V: 2.26295
+  response: 7E8056203BA01CF
+- expected_values:
+    KA_AAT_V: 2.32649
+  response: 7E8056203BA01DC
+- expected_values:
+    KA_AAT_V: 2.34604
+  response: 7E8056203BA01E0
