@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.221E1A
+test_cases:
+- expected_values:
+    KA_PCM_CMD_TRANS_MAIN_LINE_P: 408
+  response: 7E805621E1A00CC
+- expected_values:
+    KA_PCM_CMD_TRANS_MAIN_LINE_P: 568
+  response: 7E805621E1A011C
+- expected_values:
+    KA_PCM_CMD_TRANS_MAIN_LINE_P: 620
+  response: 7E805621E1A0136
+- expected_values:
+    KA_PCM_CMD_TRANS_MAIN_LINE_P: 652
+  response: 7E805621E1A0146
+- expected_values:
+    KA_PCM_CMD_TRANS_MAIN_LINE_P: 688
+  response: 7E805621E1A0158
+- expected_values:
+    KA_PCM_CMD_TRANS_MAIN_LINE_P: 782
+  response: 7E805621E1A0187
+- expected_values:
+    KA_PCM_CMD_TRANS_MAIN_LINE_P: 1114
+  response: 7E805621E1A022D

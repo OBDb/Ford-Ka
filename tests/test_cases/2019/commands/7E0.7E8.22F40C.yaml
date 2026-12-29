@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.22F40C
+test_cases:
+- expected_values:
+    KA_RPM: 958.25
+  response: 7E80562F40C0EF9
+- expected_values:
+    KA_RPM: 979.75
+  response: 7E80562F40C0F4F
+- expected_values:
+    KA_RPM: 1209
+  response: 7E80562F40C12E4
+- expected_values:
+    KA_RPM: 1480.5
+  response: 7E80562F40C1722
+- expected_values:
+    KA_RPM: 1573.5
+  response: 7E80562F40C1896
+- expected_values:
+    KA_RPM: 1671.25
+  response: 7E80562F40C1A1D
+- expected_values:
+    KA_RPM: 1734.75
+  response: 7E80562F40C1B1B
+- expected_values:
+    KA_RPM: 1751.75
+  response: 7E80562F40C1B5F
+- expected_values:
+    KA_RPM: 4835.75
+  response: 7E80562F40C4B8F

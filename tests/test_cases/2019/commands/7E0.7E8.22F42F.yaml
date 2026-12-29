@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22F42F
+test_cases:
+- expected_values:
+    KA_FLI_7E0: 2.35294
+  response: 7E80462F42F06
+- expected_values:
+    KA_FLI_7E0: 9.41176
+  response: 7E80462F42F18
+- expected_values:
+    KA_FLI_7E0: 14.90196
+  response: 7E80462F42F26
+- expected_values:
+    KA_FLI_7E0: 15.29412
+  response: 7E80462F42F27
+- expected_values:
+    KA_FLI_7E0: 16.86275
+  response: 7E80462F42F2B

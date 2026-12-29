@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.221505
+test_cases:
+- expected_values:
+    KA_VSS_HD: 18.58594
+  response: 7E805621505094B
+- expected_values:
+    KA_VSS_HD: 23.65625
+  response: 7E8056215050BD4
+- expected_values:
+    KA_VSS_HD: 30.16406
+  response: 7E8056215050F15
+- expected_values:
+    KA_VSS_HD: 35.85938
+  response: 7E80562150511EE
+- expected_values:
+    KA_VSS_HD: 37.64062
+  response: 7E80562150512D2
+- expected_values:
+    KA_VSS_HD: 37.71875
+  response: 7E80562150512DC
+- expected_values:
+    KA_VSS_HD: 46.28906
+  response: '7E8056215051725'
+- expected_values:
+    KA_VSS_HD: 53.39844
+  response: 7E8056215051AB3
+- expected_values:
+    KA_VSS_HD: 67.14844
+  response: '7E8056215052193'
